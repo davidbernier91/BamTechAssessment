@@ -1,0 +1,105 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\dbern\\repos\\technical-exercise\\tech_exercise_v.0.0.4\\tech_exercise\\package\\exercise1\\api\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{CA71C904-2E24-CA7B-082F-D50A8A53BA59}|StargateAPI.csproj|c:\\users\\dbern\\repos\\technical-exercise\\tech_exercise_v.0.0.4\\tech_exercise\\package\\exercise1\\api\\business\\queries\\getpersonbyname.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CA71C904-2E24-CA7B-082F-D50A8A53BA59}|StargateAPI.csproj|solutionrelative:business\\queries\\getpersonbyname.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CA71C904-2E24-CA7B-082F-D50A8A53BA59}|StargateAPI.csproj|c:\\users\\dbern\\repos\\technical-exercise\\tech_exercise_v.0.0.4\\tech_exercise\\package\\exercise1\\api\\business\\queries\\getpeople.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CA71C904-2E24-CA7B-082F-D50A8A53BA59}|StargateAPI.csproj|solutionrelative:business\\queries\\getpeople.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CA71C904-2E24-CA7B-082F-D50A8A53BA59}|StargateAPI.csproj|c:\\users\\dbern\\repos\\technical-exercise\\tech_exercise_v.0.0.4\\tech_exercise\\package\\exercise1\\api\\business\\queries\\getastronautdutiesbyname.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CA71C904-2E24-CA7B-082F-D50A8A53BA59}|StargateAPI.csproj|solutionrelative:business\\queries\\getastronautdutiesbyname.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CA71C904-2E24-CA7B-082F-D50A8A53BA59}|StargateAPI.csproj|c:\\users\\dbern\\repos\\technical-exercise\\tech_exercise_v.0.0.4\\tech_exercise\\package\\exercise1\\api\\business\\queries\\addastronautduty.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CA71C904-2E24-CA7B-082F-D50A8A53BA59}|StargateAPI.csproj|solutionrelative:business\\queries\\addastronautduty.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CA71C904-2E24-CA7B-082F-D50A8A53BA59}|StargateAPI.csproj|c:\\users\\dbern\\repos\\technical-exercise\\tech_exercise_v.0.0.4\\tech_exercise\\package\\exercise1\\api\\business\\commands\\createastronautduty.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CA71C904-2E24-CA7B-082F-D50A8A53BA59}|StargateAPI.csproj|solutionrelative:business\\commands\\createastronautduty.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 484,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "GetPersonByName.cs",
+              "DocumentMoniker": "C:\\Users\\dbern\\repos\\technical-exercise\\tech_exercise_v.0.0.4\\tech_exercise\\package\\exercise1\\api\\Business\\Queries\\GetPersonByName.cs",
+              "RelativeDocumentMoniker": "Business\\Queries\\GetPersonByName.cs",
+              "ToolTip": "C:\\Users\\dbern\\repos\\technical-exercise\\tech_exercise_v.0.0.4\\tech_exercise\\package\\exercise1\\api\\Business\\Queries\\GetPersonByName.cs",
+              "RelativeToolTip": "Business\\Queries\\GetPersonByName.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAAA1wBYAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-14T00:11:28.379Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "GetAstronautDutiesByName.cs",
+              "DocumentMoniker": "C:\\Users\\dbern\\repos\\technical-exercise\\tech_exercise_v.0.0.4\\tech_exercise\\package\\exercise1\\api\\Business\\Queries\\GetAstronautDutiesByName.cs",
+              "RelativeDocumentMoniker": "Business\\Queries\\GetAstronautDutiesByName.cs",
+              "ToolTip": "C:\\Users\\dbern\\repos\\technical-exercise\\tech_exercise_v.0.0.4\\tech_exercise\\package\\exercise1\\api\\Business\\Queries\\GetAstronautDutiesByName.cs",
+              "RelativeToolTip": "Business\\Queries\\GetAstronautDutiesByName.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-14T00:09:15.163Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "AddAstronautDuty.cs",
+              "DocumentMoniker": "C:\\Users\\dbern\\repos\\technical-exercise\\tech_exercise_v.0.0.4\\tech_exercise\\package\\exercise1\\api\\Business\\Queries\\AddAstronautDuty.cs",
+              "RelativeDocumentMoniker": "Business\\Queries\\AddAstronautDuty.cs",
+              "ToolTip": "C:\\Users\\dbern\\repos\\technical-exercise\\tech_exercise_v.0.0.4\\tech_exercise\\package\\exercise1\\api\\Business\\Queries\\AddAstronautDuty.cs",
+              "RelativeToolTip": "Business\\Queries\\AddAstronautDuty.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-14T00:09:03.269Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "GetPeople.cs",
+              "DocumentMoniker": "C:\\Users\\dbern\\repos\\technical-exercise\\tech_exercise_v.0.0.4\\tech_exercise\\package\\exercise1\\api\\Business\\Queries\\GetPeople.cs",
+              "RelativeDocumentMoniker": "Business\\Queries\\GetPeople.cs",
+              "ToolTip": "C:\\Users\\dbern\\repos\\technical-exercise\\tech_exercise_v.0.0.4\\tech_exercise\\package\\exercise1\\api\\Business\\Queries\\GetPeople.cs",
+              "RelativeToolTip": "Business\\Queries\\GetPeople.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAxwB8AAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-14T00:08:59.961Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "CreateAstronautDuty.cs",
+              "DocumentMoniker": "C:\\Users\\dbern\\repos\\technical-exercise\\tech_exercise_v.0.0.4\\tech_exercise\\package\\exercise1\\api\\Business\\Commands\\CreateAstronautDuty.cs",
+              "RelativeDocumentMoniker": "Business\\Commands\\CreateAstronautDuty.cs",
+              "ToolTip": "C:\\Users\\dbern\\repos\\technical-exercise\\tech_exercise_v.0.0.4\\tech_exercise\\package\\exercise1\\api\\Business\\Commands\\CreateAstronautDuty.cs",
+              "RelativeToolTip": "Business\\Commands\\CreateAstronautDuty.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAADAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-13T06:46:28.313Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
